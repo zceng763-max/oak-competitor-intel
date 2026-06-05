@@ -1,0 +1,4 @@
+# Oak Meeting AI — Workstream B Root Dependencies
+# Copy to competitor-monitoring/requirements.txt for pipeline use
+
+-r competitor-monitoring/requirements.txt

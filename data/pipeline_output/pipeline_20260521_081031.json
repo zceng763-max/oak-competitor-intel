@@ -1,0 +1,166 @@
+{
+  "run_id": "20260521_081031",
+  "started_at": "2026-05-21T08:10:31.533530",
+  "competitors_scraped": 15,
+  "competitors_unreachable": 3,
+  "changes_detected": [
+    {
+      "competitor": "Granola",
+      "url": "https://granola.ai/",
+      "detected_at": "2026-05-21T08:21:03.917242",
+      "change_ratio": 0.0312,
+      "diff_summary": "➕ 1 addition · ➖ 1 removal · (3.1% changed)",
+      "added": [
+        "Introducing Briefs The AI notepad for people in back-to-back meetingsGranola takes your raw meeting notes and makes them awesomeYour notes + transcriptIntro call: AllFound100, growingAI enhancedIntro call: AllFound100, growinguse tuesday.ai, v manual180\"a priority for q2\"AllFound Overview100 employees, adding 20 more next quarterOffice in San Francisco and AustinCurrent Provider (Tuesday.ai)Data input is too manualToo complex for non-technical team members$180 per employee per year (\"too expensive\")Their RequirementsFinding a better tool is \"a priority for Q2\"Need secure information sharingHelping the world's best product teams focus more on their meetingsHow it worksGranola is like Apple Notes, but it also  transcribes  your meetingIntro call: AllFound100, growingWhen the meeting ends, Granola  enhances  the notes you've writtenIntro call: AllFound100, growinguse tuesday.ai, v manual180\"a priority for q2\"AllFound Overview100 employees, adding 20 more next quarterOffice in San Francisco and AustinCurrent Provider (Tuesday.ai)Data input is too manualToo complex for non-technical team members$180 per employee per year (\"too expensive\")Their RequirementsFinding a better tool is \"a priority for Q2\"Need secure information sharingWorks on all platforms, no meeting botsGranola transcribes your computer's audio directly, with no meeting bots joining your callWorks on all platforms, no meeting botsGranola transcribes your computer's audio directly, with no meeting bots joining your call\"Granola has become indispensable — feels like I'm living in the future.\"John BorthwickInvestor, Betaworks\"Granola has become indispensable — feels like I'm living in the future.\"John BorthwickInvestor, BetaworksCustomer discovery1 on 1User InterviewPitchStandupCustomer discovery1 on 1User InterviewPitchStandupUpstart Health intro callToday 8:10 AMJim, Michaela +5About themKey takeawaysDecision-making insightsBudget & TimelineNext StepsGet notes in the format your team needsMake use of our customizable templates for your most common meeting types like customer discovery calls, user interviews or 1 on 1s.Get notes in the format your team needsMake use of our customizable templates for your most common meeting types like customer discovery calls, user interviews or 1 on 1s.Put your meetings to workGranola has the latest AI models built in, so it can help you do your post-meeting action itemsPut your meetings to workGranola has the latest AI models built in, so it can help you do your post-meeting action items\"The addiction is real — at this point I can't imagine life without it."
+      ],
+      "removed": [
+        "Introducing Briefs The AI notepad for people in back-to-back meetingsGranola takes your raw meeting notes and makes them awesomeYour notes + transcriptIntro call: AllFound100, growingAI enhancedIntro call: AllFound100, growinguse tuesday.ai, v manual180\"a priority for q2\"AllFound Overview100 employees, adding 20 more next quarterOffice in San Francisco and AustinCurrent Provider (Tuesday.ai)Data input is too manualToo complex for non-technical team members$180 per employee per year (\"too expensive\")Their RequirementsFinding a better tool is \"a priority for Q2\"Need secure information sharingHelping the world's best product teams focus more on their meetingsHow it worksGranola is like Apple Notes, but it also  transcribes  your meetingIntro call: AllFound100, growingWhen the meeting ends, Granola  enhances  the notes you've writtenIntro call: AllFound100, growinguse tuesday.ai, v manual180\"a priority for q2\"AllFound Overview100 employees, adding 20 more next quarterOffice in San Francisco and AustinCurrent Provider (Tuesday.ai)Data input is too manualToo complex for non-technical team members$180 per employee per year (\"too expensive\")Their RequirementsFinding a better tool is \"a priority for Q2\"Need secure information sharingWorks on all platforms, no meeting botsGranola transcribes your computer's audio directly, with no meeting bots joining your callWorks on all platforms, no meeting botsGranola transcribes your computer's audio directly, with no meeting bots joining your call\"Granola has become indispensable — feels like I'm living in the future.\"John BorthwickInvestor, Betaworks\"Granola has become indispensable — feels like I'm living in the future.\"John BorthwickInvestor, BetaworksCustomer discovery1 on 1User InterviewPitchStandupCustomer discovery1 on 1User InterviewPitchStandupUpstart Health intro callToday 8:00 AMJim, Michaela +5About themKey takeawaysDecision-making insightsBudget & TimelineNext StepsGet notes in the format your team needsMake use of our customizable templates for your most common meeting types like customer discovery calls, user interviews or 1 on 1s.Get notes in the format your team needsMake use of our customizable templates for your most common meeting types like customer discovery calls, user interviews or 1 on 1s.Put your meetings to workGranola has the latest AI models built in, so it can help you do your post-meeting action itemsPut your meetings to workGranola has the latest AI models built in, so it can help you do your post-meeting action items\"The addiction is real — at this point I can't imagine life without it."
+      ],
+      "changed_sections": [
+        "pricing"
+      ],
+      "new_content_hash": "68a0e97fb20bb2db39c70a7ebe56cf29111c428807745ddc8ac97623f05704b8",
+      "old_content_hash": "05ecb90cc5483b724792c3e2cda49a70b274fe8aa38d6eeffd0f9121e2b7b4fb",
+      "classification": {
+        "change_type": "marketing_update",
+        "relevance_to_oak": "medium",
+        "urgency": "monitor",
+        "recommended_action": "Monitor Granola's positioning around 'no meeting bots' and template customization, but no immediate action required as the core offering remains similar.",
+        "reasoning": "The change primarily involves minor copy adjustments and a refreshed example meeting scenario (time changed from 8:00 AM to 8:10 AM), indicating a marketing refresh rather than a new feature or pricing change."
+      }
+    },
+    {
+      "competitor": "Karmet",
+      "url": "https://www.karmet.ai",
+      "detected_at": "2026-05-21T08:21:03.918563",
+      "change_ratio": 1.0,
+      "diff_summary": "⚠️ Karmet is currently unreachable — website down or DNS failure",
+      "added": [
+        "[UNREACHABLE] https://www.karmet.ai could not be reached. No content scraped."
+      ],
+      "removed": [],
+      "new_content_hash": "29b4cf228a02832fadceddb71b7e12969e3f2142d8ba0ddeae863d7825513450",
+      "old_content_hash": null,
+      "classification": {
+        "change_type": "other",
+        "relevance_to_oak": "medium",
+        "urgency": "monitor",
+        "recommended_action": "Check if Karmet's website is back online. If persistent, consider archiving this competitor.",
+        "reasoning": "Competitor site https://www.karmet.ai is unreachable. This may indicate domain expiry, server issues, or rebranding.",
+        "classification_method": "rule_based_fallback"
+      }
+    },
+    {
+      "competitor": "VoiceAI",
+      "url": "https://voiceai.hk",
+      "detected_at": "2026-05-21T08:21:03.918850",
+      "change_ratio": 1.0,
+      "diff_summary": "⚠️ VoiceAI is currently unreachable — website down or DNS failure",
+      "added": [
+        "[UNREACHABLE] https://voiceai.hk could not be reached. No content scraped."
+      ],
+      "removed": [],
+      "new_content_hash": "c15a008485daee91dd55e3ed19ed45e79a8521b054db0772cacec985acb28b7d",
+      "old_content_hash": null,
+      "classification": {
+        "change_type": "other",
+        "relevance_to_oak": "medium",
+        "urgency": "monitor",
+        "recommended_action": "Check if VoiceAI's website is back online. If persistent, consider archiving this competitor.",
+        "reasoning": "Competitor site https://voiceai.hk is unreachable. This may indicate domain expiry, server issues, or rebranding.",
+        "classification_method": "rule_based_fallback"
+      }
+    },
+    {
+      "competitor": "Tongyi Tingwu",
+      "url": "https://tingwu.aliyun.com/",
+      "detected_at": "2026-05-21T08:21:03.919182",
+      "change_ratio": 0.5,
+      "diff_summary": "➕ 1 addition · ➖ 1 removal · (50.0% changed)",
+      "added": [
+        "RecoilRoot首页帮助中心低代码应用模板，开箱即用可私有化部署API接入通义官网免费体验万语千言  心领神悟立即体验电脑端解放双手，专注聆听实时语音转文字，多语言同步翻译1小时音视频5分钟转写，智能区分发言人开始记录用户故事项目经理 志文“真是个解放生产力的会议神器！”自从有了通义听悟，再也不会因为会议太多发愁了！通义听悟会帮我完整记录沟通细节，还能总结章节速览、待办事项，两个小时的会议5分钟就能写完纪要，简直是解放生产力的会议神器~产品动态通义听悟功能上新啦快人一步解锁新功能查看详情使用场景介绍丰富场景，随心记录查看详情万语千言 心领神悟立即体验产品电脑端探索通义听悟功能学堂入门必读更新日志支持与服务帮助中心常见问题联系我们法律与合规服务协议隐私政策友情链接通义千问阿里云网站备案/许可证号：浙B2-20080101-4浙公网安备33010602009975号"
+      ],
+      "removed": [
+        "RecoilRoot已暂停 00:00:00首页我的记录我的收藏我的分享发现回收站帮助与反馈企业API全面降价，支持自定义prompt低代码应用模板，开箱即用可私有化部署立即登录免费使用听悟一下，高效开会随心“读”播客开启实时记录实时语音转文字同步翻译，智能总结要点上传音视频音视频转文字区分发言人，一键导出播客链接转写输入 RSS 订阅链接无需下载，智能提炼总结快速入门【示例】上课用通义听悟，学习效率UPUP🚀01:53立即了解【示例】开会用通义听悟，高效又省心🎉02:14立即了解【示例】听播客、看视频...花式玩转通义听悟🔮02:00立即了解"
+      ],
+      "changed_sections": [
+        "general"
+      ],
+      "new_content_hash": "2091e81018d33ea04d486009383dfa4fd8ad1e00f7bd61fae6618d49c2f5e729",
+      "old_content_hash": "4c2d75755451d89fbc87902bf775e96a3ec0c05b252b8d1a6fccfda635ca4da0",
+      "classification": {
+        "change_type": "marketing_update",
+        "relevance_to_oak": "medium",
+        "urgency": "monitor",
+        "recommended_action": "Monitor Tongyi Tingwu's positioning shift and review Oak's own homepage messaging to ensure differentiation in the HK market.",
+        "reasoning": "The change reflects a homepage redesign and messaging update, not a new feature or pricing change, but it indicates a strategic focus on low-code templates and private deployment which could appeal to enterprise users in HK."
+      }
+    },
+    {
+      "competitor": "CantoSub AI",
+      "url": "https://cantosub.ai",
+      "detected_at": "2026-05-21T08:21:03.919509",
+      "change_ratio": 1.0,
+      "diff_summary": "⚠️ CantoSub AI is currently unreachable — website down or DNS failure",
+      "added": [
+        "[UNREACHABLE] https://cantosub.ai could not be reached. No content scraped."
+      ],
+      "removed": [],
+      "new_content_hash": "88788b34adb9c9244a074dab142d01bb12482998b80607220842a19152a7094a",
+      "old_content_hash": null,
+      "classification": {
+        "change_type": "other",
+        "relevance_to_oak": "medium",
+        "urgency": "monitor",
+        "recommended_action": "Check if CantoSub AI's website is back online. If persistent, consider archiving this competitor.",
+        "reasoning": "Competitor site https://cantosub.ai is unreachable. This may indicate domain expiry, server issues, or rebranding.",
+        "classification_method": "rule_based_fallback"
+      }
+    }
+  ],
+  "feed_entries": {},
+  "classifications": [
+    {
+      "change_type": "marketing_update",
+      "relevance_to_oak": "medium",
+      "urgency": "monitor",
+      "recommended_action": "Monitor Granola's positioning around 'no meeting bots' and template customization, but no immediate action required as the core offering remains similar.",
+      "reasoning": "The change primarily involves minor copy adjustments and a refreshed example meeting scenario (time changed from 8:00 AM to 8:10 AM), indicating a marketing refresh rather than a new feature or pricing change."
+    },
+    {
+      "change_type": "other",
+      "relevance_to_oak": "medium",
+      "urgency": "monitor",
+      "recommended_action": "Check if Karmet's website is back online. If persistent, consider archiving this competitor.",
+      "reasoning": "Competitor site https://www.karmet.ai is unreachable. This may indicate domain expiry, server issues, or rebranding.",
+      "classification_method": "rule_based_fallback"
+    },
+    {
+      "change_type": "other",
+      "relevance_to_oak": "medium",
+      "urgency": "monitor",
+      "recommended_action": "Check if VoiceAI's website is back online. If persistent, consider archiving this competitor.",
+      "reasoning": "Competitor site https://voiceai.hk is unreachable. This may indicate domain expiry, server issues, or rebranding.",
+      "classification_method": "rule_based_fallback"
+    },
+    {
+      "change_type": "marketing_update",
+      "relevance_to_oak": "medium",
+      "urgency": "monitor",
+      "recommended_action": "Monitor Tongyi Tingwu's positioning shift and review Oak's own homepage messaging to ensure differentiation in the HK market.",
+      "reasoning": "The change reflects a homepage redesign and messaging update, not a new feature or pricing change, but it indicates a strategic focus on low-code templates and private deployment which could appeal to enterprise users in HK."
+    },
+    {
+      "change_type": "other",
+      "relevance_to_oak": "medium",
+      "urgency": "monitor",
+      "recommended_action": "Check if CantoSub AI's website is back online. If persistent, consider archiving this competitor.",
+      "reasoning": "Competitor site https://cantosub.ai is unreachable. This may indicate domain expiry, server issues, or rebranding.",
+      "classification_method": "rule_based_fallback"
+    }
+  ],
+  "alerts_sent": 0,
+  "errors": [],
+  "pricing_extracted": 19,
+  "completed_at": "2026-05-21T08:24:34.071512"
+}

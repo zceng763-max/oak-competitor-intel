@@ -1,0 +1,288 @@
+{
+  "run_id": "20260521_070849",
+  "started_at": "2026-05-21T07:08:49.879396",
+  "competitors_scraped": 5,
+  "competitors_unreachable": 6,
+  "changes_detected": [
+    {
+      "competitor": "Karmet",
+      "url": "https://www.karmet.ai",
+      "detected_at": "2026-05-21T07:37:38.560713",
+      "change_ratio": 1.0,
+      "diff_summary": "⚠️ Karmet is currently unreachable — website down or DNS failure",
+      "added": [
+        "[UNREACHABLE] https://www.karmet.ai could not be reached. No content scraped."
+      ],
+      "removed": [],
+      "new_content_hash": "29b4cf228a02832fadceddb71b7e12969e3f2142d8ba0ddeae863d7825513450",
+      "old_content_hash": null,
+      "classification": {
+        "change_type": "other",
+        "relevance_to_oak": "medium",
+        "urgency": "monitor",
+        "recommended_action": "Check if Karmet's website is back online. If persistent, consider archiving this competitor.",
+        "reasoning": "Competitor site https://www.karmet.ai is unreachable. This may indicate domain expiry, server issues, or rebranding.",
+        "classification_method": "rule_based_fallback"
+      }
+    },
+    {
+      "competitor": "VoiceAI",
+      "url": "https://voiceai.hk",
+      "detected_at": "2026-05-21T07:37:38.561733",
+      "change_ratio": 1.0,
+      "diff_summary": "⚠️ VoiceAI is currently unreachable — website down or DNS failure",
+      "added": [
+        "[UNREACHABLE] https://voiceai.hk could not be reached. No content scraped."
+      ],
+      "removed": [],
+      "new_content_hash": "c15a008485daee91dd55e3ed19ed45e79a8521b054db0772cacec985acb28b7d",
+      "old_content_hash": null,
+      "classification": {
+        "change_type": "other",
+        "relevance_to_oak": "medium",
+        "urgency": "monitor",
+        "recommended_action": "Check if VoiceAI's website is back online. If persistent, consider archiving this competitor.",
+        "reasoning": "Competitor site https://voiceai.hk is unreachable. This may indicate domain expiry, server issues, or rebranding.",
+        "classification_method": "rule_based_fallback"
+      }
+    },
+    {
+      "competitor": "Tongyi Tingwu",
+      "url": "https://tingwu.aliyun.com/",
+      "detected_at": "2026-05-21T07:37:38.563741",
+      "change_ratio": 0.5,
+      "diff_summary": "➕ 1 addition · ➖ 1 removal · (50.0% changed)",
+      "added": [
+        "RecoilRoot已暂停 00:00:00首页我的记录我的收藏我的分享发现回收站帮助与反馈企业API全面降价，支持自定义prompt低代码应用模板，开箱即用可私有化部署立即登录免费使用听悟一下，高效开会随心“读”播客开启实时记录实时语音转文字同步翻译，智能总结要点上传音视频音视频转文字区分发言人，一键导出播客链接转写输入 RSS 订阅链接无需下载，智能提炼总结快速入门【示例】上课用通义听悟，学习效率UPUP🚀01:53立即了解【示例】开会用通义听悟，高效又省心🎉02:14立即了解【示例】听播客、看视频...花式玩转通义听悟🔮02:00立即了解"
+      ],
+      "removed": [
+        "RecoilRoot首页帮助中心低代码应用模板，开箱即用可私有化部署API接入通义官网免费体验万语千言  心领神悟立即体验电脑端解放双手，专注聆听实时语音转文字，多语言同步翻译1小时音视频5分钟转写，智能区分发言人开始记录用户故事项目经理 志文“真是个解放生产力的会议神器！”自从有了通义听悟，再也不会因为会议太多发愁了！通义听悟会帮我完整记录沟通细节，还能总结章节速览、待办事项，两个小时的会议5分钟就能写完纪要，简直是解放生产力的会议神器~产品动态通义听悟功能上新啦快人一步解锁新功能查看详情使用场景介绍丰富场景，随心记录查看详情万语千言 心领神悟立即体验产品电脑端探索通义听悟功能学堂入门必读更新日志支持与服务帮助中心常见问题联系我们法律与合规服务协议隐私政策友情链接通义千问阿里云网站备案/许可证号：浙B2-20080101-4浙公网安备33010602009975号"
+      ],
+      "changed_sections": [
+        "general"
+      ],
+      "new_content_hash": "4c2d75755451d89fbc87902bf775e96a3ec0c05b252b8d1a6fccfda635ca4da0",
+      "old_content_hash": "2091e81018d33ea04d486009383dfa4fd8ad1e00f7bd61fae6618d49c2f5e729",
+      "classification": {
+        "change_type": "pricing_change",
+        "relevance_to_oak": "high",
+        "urgency": "immediate",
+        "recommended_action": "Review Oak's pricing strategy and consider offering a competitive discount or free tier to counter Tongyi Tingwu's price reduction.",
+        "reasoning": "Tongyi Tingwu's API price cut and new low-code templates directly target cost-sensitive HK SMBs, threatening Oak's market position."
+      }
+    },
+    {
+      "competitor": "Tongyi Tingwu",
+      "url": "https://tingwu.aliyun.com/tingwu/pricing",
+      "detected_at": "2026-05-21T07:37:38.564062",
+      "change_ratio": 0.5,
+      "diff_summary": "➕ 1 addition · ➖ 1 removal · (50.0% changed)",
+      "added": [
+        "RecoilRoot已暂停 00:00:00首页我的记录我的收藏我的分享发现回收站帮助与反馈企业API全面降价，支持自定义prompt低代码应用模板，开箱即用可私有化部署立即登录免费使用听悟一下，随心“读”播客轻松学习开启实时记录实时语音转文字同步翻译，智能总结要点上传音视频音视频转文字区分发言人，一键导出播客链接转写输入 RSS 订阅链接无需下载，智能提炼总结快速入门【示例】上课用通义听悟，学习效率UPUP🚀01:53立即了解【示例】开会用通义听悟，高效又省心🎉02:14立即了解【示例】听播客、看视频...花式玩转通义听悟🔮02:00立即了解"
+      ],
+      "removed": [
+        "RecoilRoot已暂停 00:00:00首页我的记录我的收藏我的分享发现回收站帮助与反馈企业API全面降价，支持自定义prompt低代码应用模板，开箱即用可私有化部署立即登录免费使用听悟一下，轻松学习高效开会开启实时记录实时语音转文字同步翻译，智能总结要点上传音视频音视频转文字区分发言人，一键导出播客链接转写输入 RSS 订阅链接无需下载，智能提炼总结快速入门【示例】上课用通义听悟，学习效率UPUP🚀01:53立即了解【示例】开会用通义听悟，高效又省心🎉02:14立即了解【示例】听播客、看视频...花式玩转通义听悟🔮02:00立即了解"
+      ],
+      "changed_sections": [
+        "general"
+      ],
+      "new_content_hash": "8acde6c1f62eac242e919b9be1a3be0480a80ce2fe5e3aecc0e44aa57d9c76b7",
+      "old_content_hash": "d9a586f476221f1451be50f760648cdb38d469a6a5407340758b0d0c89b9ad02",
+      "classification": {
+        "change_type": "marketing_update",
+        "relevance_to_oak": "low",
+        "urgency": "monitor",
+        "recommended_action": "No immediate action required; monitor for any future feature or pricing changes that may affect competitive positioning.",
+        "reasoning": "The change primarily involves minor copy adjustments on the homepage (e.g., '轻松学习高效开会' to '随心读播客轻松学习'), with no new features, pricing shifts, or enterprise updates detected."
+      }
+    },
+    {
+      "competitor": "CantoSub AI",
+      "url": "https://cantosub.ai",
+      "detected_at": "2026-05-21T07:37:38.564967",
+      "change_ratio": 1.0,
+      "diff_summary": "⚠️ CantoSub AI is currently unreachable — website down or DNS failure",
+      "added": [
+        "[UNREACHABLE] https://cantosub.ai could not be reached. No content scraped."
+      ],
+      "removed": [],
+      "new_content_hash": "88788b34adb9c9244a074dab142d01bb12482998b80607220842a19152a7094a",
+      "old_content_hash": null,
+      "classification": {
+        "change_type": "other",
+        "relevance_to_oak": "medium",
+        "urgency": "monitor",
+        "recommended_action": "Check if CantoSub AI's website is back online. If persistent, consider archiving this competitor.",
+        "reasoning": "Competitor site https://cantosub.ai is unreachable. This may indicate domain expiry, server issues, or rebranding.",
+        "classification_method": "rule_based_fallback"
+      }
+    },
+    {
+      "competitor": "ChatGPT",
+      "url": "https://chatgpt.com",
+      "detected_at": "2026-05-21T07:37:38.565886",
+      "change_ratio": 1.0,
+      "diff_summary": "⚠️ ChatGPT is currently unreachable — website down or DNS failure",
+      "added": [
+        "[UNREACHABLE] https://chatgpt.com could not be reached. No content scraped."
+      ],
+      "removed": [],
+      "new_content_hash": "05eaf7ffc2cf34b1cdc05bb2d538136492ddb1e91f99a59d2844d2539e3f413c",
+      "old_content_hash": null,
+      "classification": {
+        "change_type": "other",
+        "relevance_to_oak": "medium",
+        "urgency": "monitor",
+        "recommended_action": "Check if ChatGPT's website is back online. If persistent, consider archiving this competitor.",
+        "reasoning": "Competitor site https://chatgpt.com is unreachable. This may indicate domain expiry, server issues, or rebranding.",
+        "classification_method": "rule_based_fallback"
+      }
+    },
+    {
+      "competitor": "Gemini",
+      "url": "https://gemini.google.com",
+      "detected_at": "2026-05-21T07:37:38.566775",
+      "change_ratio": 1.0,
+      "diff_summary": "⚠️ Gemini is currently unreachable — website down or DNS failure",
+      "added": [
+        "[UNREACHABLE] https://gemini.google.com could not be reached. No content scraped."
+      ],
+      "removed": [],
+      "new_content_hash": "7796ec10dcd4335719f08e509670e22305d2fc54950221688b58c7e12f254ef2",
+      "old_content_hash": null,
+      "classification": {
+        "change_type": "other",
+        "relevance_to_oak": "medium",
+        "urgency": "monitor",
+        "recommended_action": "Check if Gemini's website is back online. If persistent, consider archiving this competitor.",
+        "reasoning": "Competitor site https://gemini.google.com is unreachable. This may indicate domain expiry, server issues, or rebranding.",
+        "classification_method": "rule_based_fallback"
+      }
+    },
+    {
+      "competitor": "Zoom AI Companion",
+      "url": "https://zoom.us/pricing",
+      "detected_at": "2026-05-21T07:37:38.569779",
+      "change_ratio": 0.0289,
+      "diff_summary": "➕ 2 additions · ➖ 3 removals · (2.9% changed)",
+      "added": [
+        "Zoom Room Apps",
+        "Zoom Rooms Controller"
+      ],
+      "removed": [
+        "Zoom Rooms Client",
+        "Zoom Plugin for HCL Notes",
+        "Zoom Plugin Admin Tool for HCL Notes"
+      ],
+      "changed_sections": [
+        "general"
+      ],
+      "new_content_hash": "8ac083ba9f7cc027e8f4c28b36fb0ff95aa8c152f69688055a145aea9674f759",
+      "old_content_hash": "4dd18dceb3de60f0e7f0dc9b966988a1647b5e484090251ff751f21a44683105",
+      "classification": {
+        "change_type": "product_launch",
+        "relevance_to_oak": "medium",
+        "urgency": "monitor",
+        "recommended_action": "Monitor Zoom's hardware ecosystem expansion in Hong Kong, but no immediate action required as Oak focuses on software-only AI meeting assistance.",
+        "reasoning": "Zoom is adding physical room controller and app capabilities, which expands their hardware-software integration but does not directly compete with Oak's AI meeting assistant software for the Hong Kong market."
+      }
+    },
+    {
+      "competitor": "Perplexity AI",
+      "url": "https://perplexity.ai",
+      "detected_at": "2026-05-21T07:37:38.570563",
+      "change_ratio": 1.0,
+      "diff_summary": "⚠️ Perplexity AI is currently unreachable — website down or DNS failure",
+      "added": [
+        "[UNREACHABLE] https://perplexity.ai could not be reached. No content scraped."
+      ],
+      "removed": [],
+      "new_content_hash": "8b3a25610f19a0523621e01f6bd10b655aba85e59c2df86b652b358db77bfe55",
+      "old_content_hash": null,
+      "classification": {
+        "change_type": "other",
+        "relevance_to_oak": "medium",
+        "urgency": "monitor",
+        "recommended_action": "Check if Perplexity AI's website is back online. If persistent, consider archiving this competitor.",
+        "reasoning": "Competitor site https://perplexity.ai is unreachable. This may indicate domain expiry, server issues, or rebranding.",
+        "classification_method": "rule_based_fallback"
+      }
+    }
+  ],
+  "feed_entries": {},
+  "classifications": [
+    {
+      "change_type": "other",
+      "relevance_to_oak": "medium",
+      "urgency": "monitor",
+      "recommended_action": "Check if Karmet's website is back online. If persistent, consider archiving this competitor.",
+      "reasoning": "Competitor site https://www.karmet.ai is unreachable. This may indicate domain expiry, server issues, or rebranding.",
+      "classification_method": "rule_based_fallback"
+    },
+    {
+      "change_type": "other",
+      "relevance_to_oak": "medium",
+      "urgency": "monitor",
+      "recommended_action": "Check if VoiceAI's website is back online. If persistent, consider archiving this competitor.",
+      "reasoning": "Competitor site https://voiceai.hk is unreachable. This may indicate domain expiry, server issues, or rebranding.",
+      "classification_method": "rule_based_fallback"
+    },
+    {
+      "change_type": "pricing_change",
+      "relevance_to_oak": "high",
+      "urgency": "immediate",
+      "recommended_action": "Review Oak's pricing strategy and consider offering a competitive discount or free tier to counter Tongyi Tingwu's price reduction.",
+      "reasoning": "Tongyi Tingwu's API price cut and new low-code templates directly target cost-sensitive HK SMBs, threatening Oak's market position."
+    },
+    {
+      "change_type": "marketing_update",
+      "relevance_to_oak": "low",
+      "urgency": "monitor",
+      "recommended_action": "No immediate action required; monitor for any future feature or pricing changes that may affect competitive positioning.",
+      "reasoning": "The change primarily involves minor copy adjustments on the homepage (e.g., '轻松学习高效开会' to '随心读播客轻松学习'), with no new features, pricing shifts, or enterprise updates detected."
+    },
+    {
+      "change_type": "other",
+      "relevance_to_oak": "medium",
+      "urgency": "monitor",
+      "recommended_action": "Check if CantoSub AI's website is back online. If persistent, consider archiving this competitor.",
+      "reasoning": "Competitor site https://cantosub.ai is unreachable. This may indicate domain expiry, server issues, or rebranding.",
+      "classification_method": "rule_based_fallback"
+    },
+    {
+      "change_type": "other",
+      "relevance_to_oak": "medium",
+      "urgency": "monitor",
+      "recommended_action": "Check if ChatGPT's website is back online. If persistent, consider archiving this competitor.",
+      "reasoning": "Competitor site https://chatgpt.com is unreachable. This may indicate domain expiry, server issues, or rebranding.",
+      "classification_method": "rule_based_fallback"
+    },
+    {
+      "change_type": "other",
+      "relevance_to_oak": "medium",
+      "urgency": "monitor",
+      "recommended_action": "Check if Gemini's website is back online. If persistent, consider archiving this competitor.",
+      "reasoning": "Competitor site https://gemini.google.com is unreachable. This may indicate domain expiry, server issues, or rebranding.",
+      "classification_method": "rule_based_fallback"
+    },
+    {
+      "change_type": "product_launch",
+      "relevance_to_oak": "medium",
+      "urgency": "monitor",
+      "recommended_action": "Monitor Zoom's hardware ecosystem expansion in Hong Kong, but no immediate action required as Oak focuses on software-only AI meeting assistance.",
+      "reasoning": "Zoom is adding physical room controller and app capabilities, which expands their hardware-software integration but does not directly compete with Oak's AI meeting assistant software for the Hong Kong market."
+    },
+    {
+      "change_type": "other",
+      "relevance_to_oak": "medium",
+      "urgency": "monitor",
+      "recommended_action": "Check if Perplexity AI's website is back online. If persistent, consider archiving this competitor.",
+      "reasoning": "Competitor site https://perplexity.ai is unreachable. This may indicate domain expiry, server issues, or rebranding.",
+      "classification_method": "rule_based_fallback"
+    }
+  ],
+  "alerts_sent": 0,
+  "errors": [],
+  "pricing_extracted": 19,
+  "completed_at": "2026-05-21T07:42:37.778667"
+}

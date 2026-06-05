@@ -1,0 +1,397 @@
+{
+  "run_id": "20260506_064427",
+  "started_at": "2026-05-06T06:44:27.899098",
+  "competitors_scraped": 16,
+  "changes_detected": [
+    {
+      "competitor": "Otter.ai",
+      "url": "https://otter.ai/pricing",
+      "detected_at": "2026-05-06T06:46:41.063733",
+      "change_ratio": 0.011,
+      "diff_summary": "➕ 2 additions, ➖ 2 removals (1.1% changed)",
+      "added": [
+        "Get started",
+        "Get started"
+      ],
+      "removed": [
+        "Download for Mac",
+        "Download"
+      ],
+      "new_content_hash": "586b79cafee49710ae995ddfa84ee8d9a063f4c077900e7b1b4a8fbda4b28218",
+      "old_content_hash": "8c010ab4551a28e62811b46da0bf8c55e2ce45f9a4ac3a37bba931a141bc57a1",
+      "classification": {
+        "change_type": "marketing_update",
+        "relevance_to_oak": "low",
+        "urgency": "monitor",
+        "recommended_action": "No immediate action required; continue monitoring Otter.ai for more substantive changes.",
+        "reasoning": "The change involves minor copy adjustments on the pricing page (removing 'Download for Mac' and adding 'Get started'), which is a marketing update with no direct competitive impact on Oak's Hong Kong market positioning."
+      }
+    },
+    {
+      "competitor": "Notta",
+      "url": "https://www.notta.ai/en/pricing",
+      "detected_at": "2026-05-06T06:46:41.064825",
+      "change_ratio": 1.0,
+      "diff_summary": "First scrape — new page tracked",
+      "added": [
+        "First scrape — new page tracked"
+      ],
+      "removed": [],
+      "new_content_hash": "ad19d4ce65f48971ae1a07b527506975d61de7b593ee4a706dc62c6ecc1fc236",
+      "old_content_hash": null,
+      "classification": {
+        "change_type": "other",
+        "relevance_to_oak": "low",
+        "urgency": "monitor",
+        "recommended_action": "No immediate action required. Continue monitoring Notta's pricing page for future changes.",
+        "reasoning": "The change is a first scrape of the pricing page with no actual content differences detected, so no competitive insight can be derived yet."
+      }
+    },
+    {
+      "competitor": "Notta",
+      "url": "https://www.notta.ai/features",
+      "detected_at": "2026-05-06T06:46:41.064841",
+      "change_ratio": 1.0,
+      "diff_summary": "First scrape — new page tracked",
+      "added": [
+        "First scrape — new page tracked"
+      ],
+      "removed": [],
+      "new_content_hash": "9a77bbb54b29f954cfcdabc2c678485c511800b2472d1795709b6e40d194e9c1",
+      "old_content_hash": null,
+      "classification": {
+        "change_type": "other",
+        "relevance_to_oak": "low",
+        "urgency": "monitor",
+        "recommended_action": "No immediate action needed; continue monitoring Notta for substantive updates.",
+        "reasoning": "The change is a first scrape with no actual content added or removed, so it provides no actionable competitive intelligence."
+      }
+    },
+    {
+      "competitor": "ChatGPT",
+      "url": "https://chatgpt.com/changelog",
+      "detected_at": "2026-05-06T06:46:41.067048",
+      "change_ratio": 1.0,
+      "diff_summary": "➕ 3 additions, ➖ 19 removals (100.0% changed)",
+      "added": [
+        "Unable to load site",
+        "Please try again later. If you are using a VPN, try turning it off. Check the status page for information on outages.",
+        "[IP:175.159.178.178 | Ray ID:9f76060abb949cac]"
+      ],
+      "removed": [
+        "Skip to content",
+        "Chat history",
+        "New chat",
+        "Search chats",
+        "Images",
+        "Apps",
+        "Deep research",
+        "See plans and pricing",
+        "Settings",
+        "Help",
+        "Get responses tailored to you",
+        "Log in to get answers based on saved chats, plus create images and upload files.",
+        "Log in",
+        "ChatGPT",
+        "Log in",
+        "Sign up for free",
+        "What are you working on?",
+        "Voice",
+        "By messaging ChatGPT, an AI chatbot, you agree to our Terms and have read our Privacy Policy. See Cookie Preferences."
+      ],
+      "new_content_hash": "57a852a9cc67e66be0ec7615762b6af9a4b67a23f5fbc77ca5f8db1eca83ae7c",
+      "old_content_hash": "fb4f46352ba9e93a578cd280c84306d43c615cda8b36d75b42439b90f1da656b",
+      "classification": {
+        "change_type": "other",
+        "relevance_to_oak": "low",
+        "urgency": "monitor",
+        "recommended_action": "No immediate action required; continue monitoring ChatGPT's changelog for actual feature updates.",
+        "reasoning": "The detected change is a site outage/error page, not a product update. The 19 removals and 3 additions reflect the page failing to load, not intentional changes to ChatGPT's capabilities or pricing."
+      }
+    },
+    {
+      "competitor": "ChatGPT",
+      "url": "https://openai.com/pricing",
+      "detected_at": "2026-05-06T06:46:41.067846",
+      "change_ratio": 0.7551,
+      "diff_summary": "➕ 3 additions, ➖ 333 removals (75.5% changed)",
+      "added": [
+        "Unable to load site",
+        "Please try again later. If you are using a VPN, try turning it off. Check the status page for information on outages.",
+        "[IP:175.159.178.178 | Ray ID:9f7606177c8f0655]"
+      ],
+      "removed": [
+        "About",
+        "Features",
+        "Learn",
+        "Codex",
+        "Business",
+        "Pricing",
+        "Download",
+        "Log in",
+        "Sign up for free",
+        "ChatGPT",
+        "Pricing",
+        "See pricing for our individual, business, and enterprise plans.",
+        "Free",
+        "Intelligence for everyday tasks",
+        "/ month",
+        "Get Free",
+        "Limited access to GPT-5.5 Instant",
+        "Limited messages and uploads",
+        "Limited and slower image generation",
+        "Limited deep research",
+        "Limited memory and context",
+        "Limited Codex access",
+        "Have an existing plan? See billing help⁠",
+        "Go",
+        "Keep chatting with expanded access",
+        "/ month",
+        "Get Go",
+        "Everything in Free and:",
+        "More access to GPT-5.5 Instant",
+        "More messages"
+      ],
+      "new_content_hash": "3713ee1da11f1a0898e0ed70960a2ee97991e482d8bbc57e009810b4470708a2",
+      "old_content_hash": "744745a41785b2299acafc2b601bcd43bf8d9a9b4f0ba69df4824b030b8a37cf",
+      "classification": {
+        "change_type": "other",
+        "relevance_to_oak": "low",
+        "urgency": "monitor",
+        "recommended_action": "No immediate action required; monitor OpenAI's status page for service restoration and verify if this is a temporary outage or a regional access issue affecting Hong Kong users.",
+        "reasoning": "The detected change shows a site outage or access error (likely due to VPN/regional blocking), not a deliberate pricing or feature update. This does not represent a competitive move by ChatGPT."
+      }
+    },
+    {
+      "competitor": "Claude",
+      "url": "https://claude.ai/",
+      "detected_at": "2026-05-06T06:46:41.068495",
+      "change_ratio": 1.0,
+      "diff_summary": "First scrape — new page tracked",
+      "added": [
+        "First scrape — new page tracked"
+      ],
+      "removed": [],
+      "new_content_hash": "6f870ef0e13da8d9ce79ae9841f374b931ea91f404f9f8f877b30392c71d5e8c",
+      "old_content_hash": null,
+      "classification": {
+        "change_type": "other",
+        "relevance_to_oak": "low",
+        "urgency": "monitor",
+        "recommended_action": "No immediate action required; continue monitoring Claude for substantive changes.",
+        "reasoning": "This is a first scrape with no actual content changes, so no competitive intelligence can be derived yet."
+      }
+    },
+    {
+      "competitor": "Claude",
+      "url": "https://docs.anthropic.com/en/pricing",
+      "detected_at": "2026-05-06T06:46:41.069596",
+      "change_ratio": 0.9645,
+      "diff_summary": "➕ 132 additions, ➖ 31 removals (96.4% changed)",
+      "added": [
+        "Homepage",
+        "Next",
+        "Write",
+        "Button Text",
+        "Learn",
+        "Button Text",
+        "Code",
+        "Button Text",
+        "Anthropic",
+        "© 2026 ANTHROPIC PBC",
+        "Products",
+        "Claude",
+        "Claude",
+        "Claude Code",
+        "Claude Code",
+        "Claude Code for Enterprise",
+        "Claude Code for Enterprise",
+        "Claude Cowork",
+        "Claude Cowork",
+        "Claude Security",
+        "Claude Security",
+        "Pro plan",
+        "Pro plan",
+        "Max plan",
+        "Max plan",
+        "Team plan",
+        "Team plan",
+        "Enterprise plan",
+        "Enterprise plan",
+        "Download app"
+      ],
+      "removed": [
+        "Messages",
+        "Managed Agents",
+        "Admin",
+        "Resources",
+        "API reference",
+        "English",
+        "Console",
+        "Search...",
+        "⌘K",
+        "Loading...",
+        "Loading...",
+        "Loading...",
+        "Loading...",
+        "Loading...",
+        "Loading...",
+        "Loading...",
+        "Loading...",
+        "Loading...",
+        "Loading...",
+        "Loading...",
+        "Loading...",
+        "Loading...",
+        "Loading...",
+        "Loading...",
+        "Partners",
+        "Google Cloud's Vertex AI",
+        "Learn",
+        "Use cases",
+        "Connectors",
+        "Support"
+      ],
+      "new_content_hash": "6f870ef0e13da8d9ce79ae9841f374b931ea91f404f9f8f877b30392c71d5e8c",
+      "old_content_hash": "56c82c6300eeb7c4e3304ec9522ecf228fbe86718da6f98915eb8eec78bf1b82",
+      "classification": {
+        "change_type": "product_launch",
+        "relevance_to_oak": "high",
+        "urgency": "immediate",
+        "recommended_action": "Analyze Claude Cowork and Claude Code for Enterprise features to identify gaps in Oak's Hong Kong offering, and prioritize competitive differentiation in meeting-specific AI capabilities.",
+        "reasoning": "Claude has launched new products (Claude Cowork, Claude Code for Enterprise) and restructured its product lineup, which directly competes with Oak's AI meeting assistant positioning in the Hong Kong market."
+      }
+    },
+    {
+      "competitor": "Zoom AI Companion",
+      "url": "https://zoom.us/pricing",
+      "detected_at": "2026-05-06T06:46:41.070896",
+      "change_ratio": 0.0449,
+      "diff_summary": "➕ 2 additions, ➖ 2 removals (4.5% changed)",
+      "added": [
+        "Hong Kong Dollars $",
+        "Hong Kong Dollars $"
+      ],
+      "removed": [
+        "Japanese Yen ￥",
+        "Japanese Yen ￥"
+      ],
+      "new_content_hash": "6732495d51e8361a8055728d0651593401a7db3a6cec3f54f02f9cb45ee4e95f",
+      "old_content_hash": "ea1afe6e04dbd1839e3b379e2b40adafba9f21f3cdf4ce2c2407601e4fbdd44d",
+      "classification": {
+        "change_type": "pricing_change",
+        "relevance_to_oak": "medium",
+        "urgency": "monitor",
+        "recommended_action": "Monitor Zoom's pricing page for any actual price changes in HKD; this may indicate a regional pricing strategy shift for Hong Kong.",
+        "reasoning": "The change reflects a currency display update (HKD added, JPY removed) rather than a direct feature or price change, but it signals Zoom's focus on the Hong Kong market, which is Oak's target."
+      }
+    },
+    {
+      "competitor": "Notion",
+      "url": "https://notion.so/pricing",
+      "detected_at": "2026-05-06T06:46:41.071710",
+      "change_ratio": 0.0535,
+      "diff_summary": "➕ 7 additions, ➖ 10 removals (5.3% changed)",
+      "added": [
+        "USD",
+        "$0",
+        "$10",
+        "$20",
+        "$0 per seat/month",
+        "$10 per seat/month",
+        "$20 per seat/month"
+      ],
+      "removed": [
+        "JPY",
+        "¥0",
+        "¥1,650",
+        "Japanese Consumption Tax if applicable",
+        "¥3,150",
+        "Japanese Consumption Tax if applicable",
+        "Japanese Consumption Tax if applicable",
+        "¥0 per seat/month",
+        "¥1,650 per seat/month",
+        "¥3,150 per seat/month"
+      ],
+      "new_content_hash": "2f9f3ae1099b57a42672307f3a06033d6132600c5de12c0dce9400a52baa09c6",
+      "old_content_hash": "694c9155e52a3c5e24e0bc6134f3f100ccd34d4e42febb950956a515a98f8a24",
+      "classification": {
+        "change_type": "pricing_change",
+        "relevance_to_oak": "low",
+        "urgency": "monitor",
+        "recommended_action": "No immediate action required; continue to monitor Notion's pricing strategy for any broader shifts that may affect the HK market.",
+        "reasoning": "Notion has removed JPY pricing from its pricing page, likely indicating a withdrawal or simplification of Japanese market pricing, which does not directly impact Oak's Hong Kong-focused offering."
+      }
+    }
+  ],
+  "feed_entries": {},
+  "classifications": [
+    {
+      "change_type": "marketing_update",
+      "relevance_to_oak": "low",
+      "urgency": "monitor",
+      "recommended_action": "No immediate action required; continue monitoring Otter.ai for more substantive changes.",
+      "reasoning": "The change involves minor copy adjustments on the pricing page (removing 'Download for Mac' and adding 'Get started'), which is a marketing update with no direct competitive impact on Oak's Hong Kong market positioning."
+    },
+    {
+      "change_type": "other",
+      "relevance_to_oak": "low",
+      "urgency": "monitor",
+      "recommended_action": "No immediate action required. Continue monitoring Notta's pricing page for future changes.",
+      "reasoning": "The change is a first scrape of the pricing page with no actual content differences detected, so no competitive insight can be derived yet."
+    },
+    {
+      "change_type": "other",
+      "relevance_to_oak": "low",
+      "urgency": "monitor",
+      "recommended_action": "No immediate action needed; continue monitoring Notta for substantive updates.",
+      "reasoning": "The change is a first scrape with no actual content added or removed, so it provides no actionable competitive intelligence."
+    },
+    {
+      "change_type": "other",
+      "relevance_to_oak": "low",
+      "urgency": "monitor",
+      "recommended_action": "No immediate action required; continue monitoring ChatGPT's changelog for actual feature updates.",
+      "reasoning": "The detected change is a site outage/error page, not a product update. The 19 removals and 3 additions reflect the page failing to load, not intentional changes to ChatGPT's capabilities or pricing."
+    },
+    {
+      "change_type": "other",
+      "relevance_to_oak": "low",
+      "urgency": "monitor",
+      "recommended_action": "No immediate action required; monitor OpenAI's status page for service restoration and verify if this is a temporary outage or a regional access issue affecting Hong Kong users.",
+      "reasoning": "The detected change shows a site outage or access error (likely due to VPN/regional blocking), not a deliberate pricing or feature update. This does not represent a competitive move by ChatGPT."
+    },
+    {
+      "change_type": "other",
+      "relevance_to_oak": "low",
+      "urgency": "monitor",
+      "recommended_action": "No immediate action required; continue monitoring Claude for substantive changes.",
+      "reasoning": "This is a first scrape with no actual content changes, so no competitive intelligence can be derived yet."
+    },
+    {
+      "change_type": "product_launch",
+      "relevance_to_oak": "high",
+      "urgency": "immediate",
+      "recommended_action": "Analyze Claude Cowork and Claude Code for Enterprise features to identify gaps in Oak's Hong Kong offering, and prioritize competitive differentiation in meeting-specific AI capabilities.",
+      "reasoning": "Claude has launched new products (Claude Cowork, Claude Code for Enterprise) and restructured its product lineup, which directly competes with Oak's AI meeting assistant positioning in the Hong Kong market."
+    },
+    {
+      "change_type": "pricing_change",
+      "relevance_to_oak": "medium",
+      "urgency": "monitor",
+      "recommended_action": "Monitor Zoom's pricing page for any actual price changes in HKD; this may indicate a regional pricing strategy shift for Hong Kong.",
+      "reasoning": "The change reflects a currency display update (HKD added, JPY removed) rather than a direct feature or price change, but it signals Zoom's focus on the Hong Kong market, which is Oak's target."
+    },
+    {
+      "change_type": "pricing_change",
+      "relevance_to_oak": "low",
+      "urgency": "monitor",
+      "recommended_action": "No immediate action required; continue to monitor Notion's pricing strategy for any broader shifts that may affect the HK market.",
+      "reasoning": "Notion has removed JPY pricing from its pricing page, likely indicating a withdrawal or simplification of Japanese market pricing, which does not directly impact Oak's Hong Kong-focused offering."
+    }
+  ],
+  "alerts_sent": 0,
+  "errors": [],
+  "pricing_extracted": 16,
+  "completed_at": "2026-05-06T06:49:16.879688"
+}

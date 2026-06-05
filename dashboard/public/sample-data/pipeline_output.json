@@ -1,0 +1,128 @@
+{
+  "run_id": "20260506_102200",
+  "started_at": "2026-05-06T10:22:00Z",
+  "completed_at": "2026-05-06T10:25:30Z",
+  "competitors_scraped": 19,
+  "changes_detected": [
+    {
+      "competitor": "Fathom",
+      "url": "https://fathom.video/pricing",
+      "detected_at": "2026-05-06T10:24:15Z",
+      "change_ratio": 0.15,
+      "diff_summary": "➕ 5 additions, ➖ 3 removals (15.0% changed)",
+      "added": [
+        "New Enterprise plan with SSO and dedicated support",
+        "Unlimited transcription storage for Business plan",
+        "Integrates with Salesforce, HubSpot",
+        "API access now available on Pro tier",
+        "Monthly billing now available (was annual only)"
+      ],
+      "removed": [
+        "Limited to 10 custom templates",
+        "Pro plan — annual billing only"
+      ],
+      "classification": {
+        "change_type": "pricing_change",
+        "relevance_to_oak": "high",
+        "urgency": "immediate",
+        "recommended_action": "Evaluate Fathom's new Enterprise plan pricing. Their API access on Pro tier could threaten Oak's integration strategy.",
+        "reasoning": "Pricing restructuring with API access expansion directly impacts Oak's competitive positioning.",
+        "classification_method": "gemini"
+      }
+    },
+    {
+      "competitor": "Otter.ai",
+      "url": "https://otter.ai/pricing",
+      "detected_at": "2026-05-06T10:23:45Z",
+      "change_ratio": 0.08,
+      "diff_summary": "➕ 2 additions, ➖ 1 removals (8.0% changed)",
+      "added": [
+        "New 'Otter for Enterprise' tier at custom pricing",
+        "SOC 2 Type II compliance badge added"
+      ],
+      "removed": [
+        "Mentions of 'Otter for Teams' at $30/user/mo"
+      ],
+      "classification": {
+        "change_type": "pricing_change",
+        "relevance_to_oak": "medium",
+        "urgency": "short_term",
+        "recommended_action": "Monitor Otter's enterprise push. SOC 2 compliance could be an Oak differentiator in HK.",
+        "reasoning": "Enterprise focus indicates Otter is moving upmarket, but less direct threat to HK SMB focus.",
+        "classification_method": "gemini"
+      }
+    },
+    {
+      "competitor": "Tongyi Tingwu",
+      "url": "https://tingwu.aliyun.com/pricing",
+      "detected_at": "2026-05-06T10:24:30Z",
+      "change_ratio": 0.12,
+      "diff_summary": "➕ 4 additions, ➖ 2 removals (12.0% changed)",
+      "added": [
+        "新增粤语识别支持 (New Cantonese recognition support)",
+        "香港区专属定价方案 (HK-specific pricing plan)",
+        "与钉钉集成 (DingTalk integration)",
+        "实时字幕延迟降低至2秒 (Real-time subtitle latency reduced to 2s)"
+      ],
+      "removed": [
+        "Limited to Mandarin only"
+      ],
+      "classification": {
+        "change_type": "language_support",
+        "relevance_to_oak": "high",
+        "urgency": "immediate",
+        "recommended_action": "HIGH PRIORITY: Tongyi Tingwu now supports Cantonese with HK-specific pricing. This directly competes with Oak's core differentiator. Accelerate Cantonese accuracy improvements.",
+        "reasoning": "Directly undermines Oak's Cantonese differentiation. HK-specific pricing shows Alibaba targeting the same market.",
+        "classification_method": "gemini"
+      }
+    },
+    {
+      "competitor": "Microsoft Teams (Copilot)",
+      "url": "https://www.microsoft.com/en-us/microsoft-teams/",
+      "detected_at": "2026-05-06T10:24:45Z",
+      "change_ratio": 0.05,
+      "diff_summary": "➕ 1 additions, ➖ 0 removals (5.0% changed)",
+      "added": [
+        "Teams Copilot now supports meeting recap in 30+ languages including Chinese (Simplified)"
+      ],
+      "classification": {
+        "change_type": "language_support",
+        "relevance_to_oak": "medium",
+        "urgency": "short_term",
+        "recommended_action": "Monitor Teams' language expansion. If they add Cantonese, it's a direct threat to Oak's HK positioning.",
+        "reasoning": "30+ language support included Chinese but not Cantonese yet. Important to track for HK market.",
+        "classification_method": "gemini"
+      }
+    }
+  ],
+  "feed_entries": {
+    "Fathom": [
+      {
+        "title": "New Enterprise Features: SSO, API & More",
+        "url": "https://fathom.video/blog/enterprise-features",
+        "published": "2026-05-05T14:00:00Z",
+        "source": "rss",
+        "competitor": "Fathom",
+        "feed_type": "blog"
+      }
+    ],
+    "OpenAI ChatGPT": [
+      {
+        "title": "GPT-4o now supports real-time audio transcription",
+        "url": "https://openai.com/blog/gpt-4o-audio",
+        "published": "2026-05-04T16:00:00Z",
+        "source": "rss",
+        "competitor": "OpenAI ChatGPT",
+        "feed_type": "blog"
+      }
+    ]
+  },
+  "classifications": [
+    {"change_type": "pricing_change", "relevance_to_oak": "high", "urgency": "immediate", "recommended_action": "Evaluate Fathom's new Enterprise plan pricing...", "reasoning": "Pricing restructuring with API access expansion..."},
+    {"change_type": "pricing_change", "relevance_to_oak": "medium", "urgency": "short_term", "recommended_action": "Monitor Otter's enterprise push...", "reasoning": "Enterprise focus indicates Otter is moving upmarket..."},
+    {"change_type": "language_support", "relevance_to_oak": "high", "urgency": "immediate", "recommended_action": "HIGH PRIORITY: Tongyi Tingwu now supports Cantonese...", "reasoning": "Directly undermines Oak's Cantonese differentiation..."},
+    {"change_type": "language_support", "relevance_to_oak": "medium", "urgency": "short_term", "recommended_action": "Monitor Teams' language expansion...", "reasoning": "30+ language support included Chinese but not Cantonese..."}
+  ],
+  "alerts_sent": 2,
+  "errors": []
+}

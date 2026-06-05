@@ -1,0 +1,16 @@
+.DS_Store
+.env
+*.pyc
+__pycache__/
+node_modules/
+dist/
+.vite/
+
+# Data files (generated at runtime)
+competitor-monitoring/data/
+dashboard/public/data/
+
+# IDE
+.idea/
+.vscode/
+.Rhistory

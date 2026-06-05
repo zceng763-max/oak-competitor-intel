@@ -1,0 +1,168 @@
+{
+  "name": "Competitor Intelligence Pipeline",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "hours",
+              "hoursInterval": 12
+            }
+          ]
+        }
+      },
+      "id": "scheduler-trigger",
+      "name": "Schedule (Every 12h)",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1,
+      "position": [250, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Execute the Python pipeline script\n// Configure the path to match your deployment\n\nconst { execSync } = require('child_process');\n\nconst pipelienPath = '/path/to/streamB/competitor-monitoring/pipeline.py';\nconst pythonCmd = 'python3';\n\ntry {\n  const output = execSync(`${pythonCmd} ${pipelinePath}`, {\n    timeout: 120000,\n    env: {\n      ...process.env,\n      GEMINI_API_KEY: $env.GEMINI_API_KEY,\n      ALERT_SLACK_WEBHOOK_URL: $env.ALERT_SLACK_WEBHOOK_URL\n    }\n  });\n  \n  return [{ success: true, output: output.toString() }];\n} catch (error) {\n  return [{ success: false, error: error.message, stderr: error.stderr?.toString() }];\n}"
+      },
+      "id": "exec-pipeline",
+      "name": "Run Pipeline Script",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [450, 300]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict"
+          },
+          "conditions": [
+            {
+              "id": "check-success",
+              "leftValue": "={{ $json.success }}",
+              "rightValue": true,
+              "type": "boolean"
+            }
+          ],
+          "combinator": "and"
+        }
+      },
+      "id": "if-success",
+      "name": "Pipeline Succeeded?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [650, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "const items = $input.all();\nconst output = items.map(item => item.json);\n\n// Parse pipeline output to extract changes and alerts\nconst result = output[0];\n\nif (result.success) {\n  return [{\n    status: 'success',\n    message: `Pipeline completed successfully`,\n    timestamp: new Date().toISOString()\n  }];\n} else {\n  return [{\n    status: 'failed',\n    error: result.error,\n    stderr: result.stderr,\n    timestamp: new Date().toISOString()\n  }];\n}"
+      },
+      "id": "format-output",
+      "name": "Format Output",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [850, 250]
+    },
+    {
+      "parameters": {
+        "jsCode": "const items = $input.all();\nconst result = items[0].json;\n\nreturn [{\n  error: result.error || 'Unknown error',\n  stderr: result.stderr || 'No stderr',\n  timestamp: result.timestamp\n}];"
+      },
+      "id": "format-error",
+      "name": "Format Error Output",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [850, 400]
+    },
+    {
+      "parameters": {
+        "channel": "{{ $env.ALERT_SLACK_CHANNEL || '#alerts' }}",
+        "text": "=✅ Competitor Intelligence Pipeline completed successfully at {{ $json.timestamp }}",
+        "username": "Oak Competitor Monitor"
+      },
+      "id": "slack-success",
+      "name": "Slack: Success Notification",
+      "type": "n8n-nodes-base.slack",
+      "typeVersion": 1,
+      "position": [1050, 200]
+    },
+    {
+      "parameters": {
+        "channel": "{{ $env.ALERT_SLACK_CHANNEL || '#alerts' }}",
+        "text": "=❌ Competitor Intelligence Pipeline FAILED:\nError: {{ $json.error }}\nStderr: {{ $json.stderr }}",
+        "username": "Oak Competitor Monitor"
+      },
+      "id": "slack-error",
+      "name": "Slack: Error Notification",
+      "type": "n8n-nodes-base.slack",
+      "typeVersion": 1,
+      "position": [1050, 400]
+    }
+  ],
+  "connections": {
+    "Schedule (Every 12h)": {
+      "main": [
+        [
+          {
+            "node": "Run Pipeline Script",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run Pipeline Script": {
+      "main": [
+        [
+          {
+            "node": "Pipeline Succeeded?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Pipeline Succeeded?": {
+      "main": [
+        [
+          {
+            "node": "Format Output",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Format Error Output",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Format Output": {
+      "main": [
+        [
+          {
+            "node": "Slack: Success Notification",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Format Error Output": {
+      "main": [
+        [
+          {
+            "node": "Slack: Error Notification",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {},
+  "staticData": null,
+  "tags": ["competitor-monitoring", "oak", "market-intelligence"]
+}

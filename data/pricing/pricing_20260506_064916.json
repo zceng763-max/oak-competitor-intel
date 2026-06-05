@@ -1,0 +1,411 @@
+{
+  "last_updated": "2026-05-06T06:48:01.767115",
+  "competitors": [
+    {
+      "competitor": "Otter.ai",
+      "category": "Direct — Global Leader",
+      "currency": "USD",
+      "has_free": true,
+      "free_tier_notes": "Basic plan: Free forever, 300 monthly transcription minutes, 3 lifetime audio/video file imports, up to 30 min per meeting, 1 concurrent meeting, 5 max workspace members, 25 most recent conversations.",
+      "plans": [
+        {
+          "plan_name": "Basic",
+          "price_monthly": "Free",
+          "price_yearly": null,
+          "key_features": [
+            "300 monthly transcription minutes",
+            "3 lifetime audio/video file imports",
+            "Live transcription and speaker identification",
+            "iOS and Android apps",
+            "AI Chat within and across meetings"
+          ]
+        },
+        {
+          "plan_name": "Pro",
+          "price_monthly": "$8.33",
+          "price_yearly": "$8.33/user/month (billed annually, save 51%)",
+          "key_features": [
+            "1200 in-app recording minutes per month",
+            "10 monthly audio/video file imports",
+            "Up to 90 min per meeting",
+            "Advanced search, export & playback",
+            "Salesforce, HubSpot, Zapier integrations"
+          ]
+        },
+        {
+          "plan_name": "Business",
+          "price_monthly": "$19.99",
+          "price_yearly": "$19.99/user/month (billed annually, save 33%)",
+          "key_features": [
+            "Unlimited meetings + in-app recordings",
+            "Unlimited audio/video file imports",
+            "Up to 4 hours per meeting",
+            "Enhanced admin features and activity logs",
+            "Join 3 concurrent meetings"
+          ]
+        },
+        {
+          "plan_name": "Enterprise",
+          "price_monthly": "Custom",
+          "price_yearly": null,
+          "key_features": [
+            "Unlimited custom AI workflows",
+            "Otter Sales Notetaker",
+            "SSO, SCIM, Domain Capture",
+            "HIPAA compliance (add-on)",
+            "Otter API & Webhooks"
+          ]
+        }
+      ],
+      "enterprise_notes": "Enterprise plan requires scheduling a demo. Includes unlimited custom AI workflows, Otter Sales Notetaker, custom integrations, SSO, SCIM, Domain Capture, enterprise-grade security, HIPAA compliance (add-on), Otter API & Webhooks, video replay for Zoom and Google Meet, and Customer Success Program.",
+      "pricing_notes": "Prices in USD. Annual billing offers savings (51% on Pro, 33% on Business). Student/teacher discount available: 20% off Pro Monthly and Pro Annual plans with .edu email. Payment via credit/debit cards, Apple App Store, or Google Play. PayPal not yet supported.",
+      "pricing_page_url": "https://otter.ai/pricing"
+    },
+    {
+      "competitor": "Fireflies.ai",
+      "category": "Direct — Global Leader",
+      "currency": "USD",
+      "has_free": true,
+      "free_tier_notes": "Free forever plan with unlimited transcription (limited AI summaries), 800 mins storage per seat, supports Zoom, GMeet, Teams, and more.",
+      "plans": [
+        {
+          "plan_name": "Pro",
+          "price_monthly": "$18",
+          "price_yearly": "$10 per seat/month, billed annually",
+          "key_features": [
+            "Unlimited transcription",
+            "Unlimited AI summaries",
+            "8,000 mins storage per seat",
+            "Download transcripts, summaries, recordings",
+            "Personal Assistant & Voice Agents"
+          ]
+        },
+        {
+          "plan_name": "Business",
+          "price_monthly": "$29",
+          "price_yearly": "$19 per seat/month, billed annually",
+          "key_features": [
+            "Unlimited transcription & AI summaries",
+            "Unlimited storage",
+            "Video recording",
+            "Conversation intelligence & team analytics",
+            "30 AI credits"
+          ]
+        },
+        {
+          "plan_name": "Enterprise",
+          "price_monthly": "$39",
+          "price_yearly": "$39 per seat/month, billed annually",
+          "key_features": [
+            "Unlimited transcription & AI summaries",
+            "Unlimited storage",
+            "Rules engine, SSO, SCIM",
+            "HIPAA compliance & private storage",
+            "50 AI credits & dedicated account manager"
+          ]
+        }
+      ],
+      "enterprise_notes": "Enterprise plan includes advanced security (SSO, SCIM, HIPAA, private storage), custom data retention, super admin role, and dedicated account manager.",
+      "pricing_notes": "Annual billing offers savings up to 44%. Free tier has limited AI summaries and 800 mins storage. Pro and Business have rate limits. AI credits vary by plan (20/30/50).",
+      "pricing_page_url": "https://fireflies.ai/pricing"
+    },
+    {
+      "competitor": "Notta",
+      "category": "Direct — Global Leader",
+      "currency": "JPY",
+      "has_free": null,
+      "free_tier_notes": "",
+      "plans": [],
+      "enterprise_notes": null,
+      "pricing_notes": "Pricing info not found in scraped content",
+      "pricing_page_url": "https://www.notta.ai/features"
+    },
+    {
+      "competitor": "Fathom",
+      "category": "Direct — Global Leader",
+      "currency": "USD",
+      "has_free": true,
+      "free_tier_notes": "Free forever plan with unlimited recordings + transcriptions, choice of bot-free or bot capture type (beta), instant AI call summaries, clips, playlists, and search across calls.",
+      "plans": [
+        {
+          "plan_name": "Free",
+          "price_monthly": "$0",
+          "price_yearly": "$0",
+          "key_features": [
+            "Unlimited recordings + transcriptions",
+            "Choice of bot-free or bot capture type (beta)",
+            "Instant AI call summaries",
+            "Clips, playlists, + search across calls"
+          ]
+        },
+        {
+          "plan_name": "Premium",
+          "price_monthly": "$20",
+          "price_yearly": "$16",
+          "key_features": [
+            "Everything from Free",
+            "Advanced call summaries",
+            "AI-generated action items",
+            "Conversational meeting assistant",
+            "Custom meeting bot"
+          ]
+        },
+        {
+          "plan_name": "Team",
+          "price_monthly": "$19",
+          "price_yearly": "$15",
+          "key_features": [
+            "Everything from Premium",
+            "Global search across shared calls",
+            "Playlists of highlights from meetings",
+            "Collaboration using comments, folders, keyword alerts",
+            "Single sign-on (SSO)"
+          ]
+        },
+        {
+          "plan_name": "Business",
+          "price_monthly": "$34",
+          "price_yearly": "$25",
+          "key_features": [
+            "Everything from Team",
+            "CRM field sync",
+            "Deal View summarizing insights",
+            "Coaching metrics and AI scorecards",
+            "Custom data retention policies"
+          ]
+        }
+      ],
+      "enterprise_notes": "Professional services available for Business plan; contact sales for more information.",
+      "pricing_notes": "Annual billing saves 22%+ compared to monthly. Team and Business plans require a minimum of 2 users. Free plan is available for individuals. Special programs exist for qualified startups (up to 2 years free Team plan) and nonprofits (10 free seats). Also offers a switching program for Gong users.",
+      "pricing_page_url": "https://fathom.video/pricing"
+    },
+    {
+      "competitor": "Granola",
+      "category": "Direct — Global Leader",
+      "currency": "USD",
+      "has_free": true,
+      "free_tier_notes": "Basic plan: $0 per user per month, includes AI meeting notes, limited meeting history, AI chat within and across meetings, shared folders for collaboration, customized note templates, multi-language support, opt out of model training any time.",
+      "plans": [
+        {
+          "plan_name": "Basic",
+          "price_monthly": "$0",
+          "price_yearly": null,
+          "key_features": [
+            "AI meeting notes",
+            "Limited meeting history",
+            "AI chat within and across meetings",
+            "Shared folders for collaboration",
+            "Customized note templates"
+          ]
+        },
+        {
+          "plan_name": "Business",
+          "price_monthly": "$14",
+          "price_yearly": null,
+          "key_features": [
+            "Unlimited meeting notes and history",
+            "Access to advanced AI thinking models",
+            "Advanced integrations with Attio, Notion, Slack, Hubspot, Affinity, and Zapier",
+            "Centralized billing & user management",
+            "Personal API access"
+          ]
+        },
+        {
+          "plan_name": "Enterprise",
+          "price_monthly": "$35",
+          "price_yearly": null,
+          "key_features": [
+            "Enterprise-grade security & admin controls",
+            "Single sign-on (SSO)",
+            "Priority support and usage analytics",
+            "Enterprise API access",
+            "Org-wide auto-deletion periods"
+          ]
+        }
+      ],
+      "enterprise_notes": "Enterprise plan at $35 per user per month includes everything in Business plus enterprise-grade security & admin controls, SSO, priority support, usage analytics, enterprise API access, org-wide auto-deletion periods, admin controls for sharing & API access, opt out of model training for everyone in the team, and org-wide notification that Granola is being used.",
+      "pricing_notes": "Granola contributes 1.5% of your subscription to remove CO₂ from the atmosphere through Stripe Climate. No yearly pricing mentioned; all prices are per user per month.",
+      "pricing_page_url": "https://granola.ai/pricing"
+    },
+    {
+      "competitor": "tl;dv",
+      "category": "Direct — Global Leader",
+      "currency": "USD",
+      "has_free": true,
+      "free_tier_notes": "Free forever plan available, but no specific limits or minutes mentioned in the scraped content.",
+      "plans": [],
+      "enterprise_notes": "Enterprise-grade security features mentioned: end-to-end encryption, GDPR compliance, SOC 2 certification, ISO 27001-certified data centers, AES-256 encryption, privately hosted AI on request, EU AI Act compliant.",
+      "pricing_notes": "Pricing info not found in scraped content. The page emphasizes a free forever plan and a 'Book a Demo' call-to-action, suggesting custom pricing for paid plans.",
+      "pricing_page_url": "https://tldv.io/features"
+    },
+    {
+      "competitor": "Subanana",
+      "category": "Direct — HK/Regional",
+      "currency": "USD",
+      "has_free": true,
+      "free_tier_notes": "Free plan includes first 15 minutes of video, max file size 3 GB, video export up to 720p with watermark, subtitle editor, subtitle & timestamp editing, subtitle translation, multi-language subtitle editing, and download subtitle files.",
+      "plans": [
+        {
+          "plan_name": "Free",
+          "price_monthly": "$0",
+          "price_yearly": null,
+          "key_features": [
+            "First 15 mins of video",
+            "Max file size 3 GB",
+            "Video export up to 720p with watermark",
+            "Subtitle editor with translation",
+            "Download subtitle files"
+          ]
+        },
+        {
+          "plan_name": "Subscription",
+          "price_monthly": "From US$ 9",
+          "price_yearly": null,
+          "key_features": [
+            "Auto subtitle / meeting transcription",
+            "Max file size 15 GB",
+            "Video export up to 4K without watermark",
+            "Subtitle editor with translation",
+            "Download subtitle files"
+          ]
+        }
+      ],
+      "enterprise_notes": null,
+      "pricing_notes": "Only two plans are listed: Free and Subscription (starting at $9/month). No yearly pricing is mentioned. The free tier has significant limitations (15 min video, 3 GB, watermark, 720p).",
+      "pricing_page_url": "https://subanana.com/"
+    },
+    {
+      "competitor": "Tongyi Tingwu",
+      "has_free": null,
+      "plans": [],
+      "pricing_notes": "Pricing info not found in scraped content",
+      "category": "Direct — HK/Regional"
+    },
+    {
+      "competitor": "ChatGPT",
+      "has_free": null,
+      "plans": [],
+      "pricing_notes": "Pricing info not found in scraped content",
+      "category": "Indirect — General AI"
+    },
+    {
+      "competitor": "Gemini",
+      "has_free": null,
+      "plans": [],
+      "pricing_notes": "Pricing info not found in scraped content",
+      "category": "Indirect — General AI"
+    },
+    {
+      "competitor": "Claude",
+      "category": "Indirect — General AI",
+      "currency": "USD",
+      "has_free": null,
+      "free_tier_notes": "",
+      "plans": [],
+      "enterprise_notes": null,
+      "pricing_notes": "Pricing info not found in scraped content",
+      "pricing_page_url": "https://docs.anthropic.com/en/pricing"
+    },
+    {
+      "competitor": "Manus",
+      "category": "Indirect — General AI",
+      "currency": "USD",
+      "has_free": null,
+      "free_tier_notes": "",
+      "plans": [],
+      "enterprise_notes": null,
+      "pricing_notes": "Pricing info not found in scraped content",
+      "pricing_page_url": "https://manus.im/"
+    },
+    {
+      "competitor": "Microsoft Teams (Copilot)",
+      "has_free": null,
+      "plans": [],
+      "pricing_notes": "Pricing info not found in scraped content",
+      "category": "Indirect — Native Platform"
+    },
+    {
+      "competitor": "Zoom AI Companion",
+      "category": "Indirect — Native Platform",
+      "currency": "HKD",
+      "has_free": null,
+      "free_tier_notes": "",
+      "plans": [],
+      "enterprise_notes": null,
+      "pricing_notes": "Pricing info not found in scraped content",
+      "pricing_page_url": "https://zoom.us/pricing"
+    },
+    {
+      "competitor": "Notion",
+      "category": "Indirect — Productivity",
+      "currency": "USD",
+      "has_free": true,
+      "free_tier_notes": "Free plan for individuals to organize personal projects and life. Includes trial of Notion AI, basic forms, basic sites, Notion Calendar, Notion Mail (syncs with Gmail), databases with subtasks, dependencies, custom properties, and more. File uploads up to 5 MB, page history 7 days, external guest limit 10.",
+      "plans": [
+        {
+          "plan_name": "Free",
+          "price_monthly": "$0",
+          "price_yearly": null,
+          "key_features": [
+            "Trial of Notion AI",
+            "Basic forms",
+            "Basic sites",
+            "Notion Calendar",
+            "Databases with subtasks, dependencies, custom properties"
+          ]
+        },
+        {
+          "plan_name": "Plus",
+          "price_monthly": "$10",
+          "price_yearly": null,
+          "key_features": [
+            "Trial of Notion AI",
+            "Custom forms",
+            "Custom sites",
+            "Unlimited charts",
+            "Unlimited file uploads"
+          ]
+        },
+        {
+          "plan_name": "Business",
+          "price_monthly": "$20",
+          "price_yearly": null,
+          "key_features": [
+            "Notion Agent",
+            "AI Meeting Notes",
+            "Enterprise Search (Beta)",
+            "SAML SSO",
+            "Granular database permissions"
+          ]
+        },
+        {
+          "plan_name": "Enterprise",
+          "price_monthly": "Custom",
+          "price_yearly": null,
+          "key_features": [
+            "Zero data retention with LLM providers",
+            "User provisioning (SCIM)",
+            "Advanced security & controls",
+            "Audit log",
+            "Customer success manager"
+          ]
+        }
+      ],
+      "enterprise_notes": "Custom pricing for organizations to operate with scalability, control, and security. Includes everything in Business plus zero data retention with LLM providers, user provisioning (SCIM), advanced security & controls, audit log, customer success manager, security & compliance connections (DLP, SIEM), domain management, advanced connections, and custom agents.",
+      "pricing_notes": "Yearly billing offers up to 20% savings. AI agents are free to try, then $10 per 1,000 monthly Notion credits. Prices are per member per month. The page also lists a detailed feature comparison table.",
+      "pricing_page_url": "https://notion.so/pricing"
+    },
+    {
+      "competitor": "Perplexity AI",
+      "has_free": null,
+      "plans": [],
+      "pricing_notes": "Pricing info not found in scraped content",
+      "category": "Indirect — Research"
+    }
+  ],
+  "errors": [
+    "Karmet: no scraped data",
+    "VoiceAI: no scraped data",
+    "CantoSub AI: no scraped data"
+  ]
+}

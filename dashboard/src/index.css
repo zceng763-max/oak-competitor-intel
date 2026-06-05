@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  @apply bg-gray-50 text-gray-900;
+}
+
+/* ── Card ── */
+.card {
+  @apply bg-white rounded-xl border border-gray-200 shadow-sm;
+}
+.card-header {
+  @apply px-5 py-4 border-b border-gray-100;
+}
+.card-body {
+  @apply px-5 py-4;
+}
+
+/* ── Stat Card ── */
+.stat-card {
+  @apply card p-5 transition-shadow hover:shadow-md;
+}
+
+/* ── Badge ── */
+.badge {
+  @apply inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium;
+}
+.badge-green  { @apply bg-emerald-50 text-emerald-700; }
+.badge-yellow { @apply bg-amber-50 text-amber-700; }
+.badge-red    { @apply bg-red-50 text-red-700; }
+.badge-blue   { @apply bg-blue-50 text-blue-700; }
+.badge-gray   { @apply bg-gray-100 text-gray-600; }
+.badge-purple { @apply bg-purple-50 text-purple-700; }
+
+/* ── Urgency colors ── */
+.urgency-immediate {
+  @apply border-l-4 border-l-red-500;
+}
+.urgency-short_term {
+  @apply border-l-4 border-l-amber-500;
+}
+.urgency-monitor {
+  @apply border-l-4 border-l-gray-300;
+}
+
+/* ── Relevance colors ── */
+.relevance-high {
+  @apply border-l-4 border-l-red-500;
+}
+.relevance-medium {
+  @apply border-l-4 border-l-amber-500;
+}
+.relevance-low {
+  @apply border-l-4 border-l-gray-300;
+}
+
+/* ── Table ── */
+.table-wrap {
+  @apply w-full text-sm;
+}
+.table-wrap th {
+  @apply text-left py-3 px-4 font-semibold text-gray-900 border-b border-gray-200;
+}
+.table-wrap td {
+  @apply py-3 px-4 border-b border-gray-100;
+}
+.table-wrap tr:hover td {
+  @apply bg-gray-50;
+}
+
+/* ── Sidebar link ── */
+.sidebar-link {
+  @apply flex items-center gap-3 px-3 py-2 rounded-lg text-sm font-medium transition-colors;
+}
+.sidebar-link-active {
+  @apply bg-blue-50 text-blue-700;
+}
+.sidebar-link-default {
+  @apply text-gray-600 hover:bg-gray-100 hover:text-gray-900;
+}
+
+/* ── Layout ── */
+.page-title {
+  @apply text-xl font-bold text-gray-900;
+}
+.page-subtitle {
+  @apply text-sm text-gray-500 mt-0.5;
+}
+
+/* ── Empty state ── */
+.empty-state {
+  @apply card text-center py-12;
+}
+.empty-state p {
+  @apply text-gray-400;
+}
